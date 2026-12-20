@@ -1,0 +1,50 @@
+Which keyword is used to inherit a class in Java?|implements|extends|inherits|super|2|EASY
+Which of these is NOT a primitive type in Java?|int|boolean|String|char|3|EASY
+What is the default value of an int instance variable?|null|1|undefined|0|4|EASY
+Which collection does not allow duplicate elements?|ArrayList|HashSet|LinkedList|Vector|2|EASY
+What does JVM stand for?|Java Virtual Machine|Java Variable Method|Joint Visual Model|Java Verified Module|1|EASY
+Which keyword prevents a method from being overridden?|static|final|abstract|private|2|MEDIUM
+Which interface does HashMap implement?|List|Set|Map|Queue|3|MEDIUM
+What is the entry point method of a Java program?|start()|run()|main()|init()|3|EASY
+Which access modifier makes a member visible only inside its own class?|public|protected|default|private|4|EASY
+Which exception is thrown when dividing an int by zero?|NullPointerException|ArithmeticException|IOException|ClassCastException|2|MEDIUM
+Which keyword is used to implement an interface in Java?|extends|implements|interface|abstract|2|EASY
+Which of these is a checked exception in Java?|NullPointerException|ArithmeticException|IOException|ArrayIndexOutOfBoundsException|3|MEDIUM
+What is the size of a char in Java?|8 bits|16 bits|32 bits|64 bits|2|MEDIUM
+Which keyword is used to refer to the current object instance?|super|this|self|current|2|EASY
+Which collection maintains insertion order and allows duplicates?|HashSet|TreeSet|ArrayList|PriorityQueue|3|EASY
+Which keyword is used to declare a constant variable?|const|static|final|immutable|3|EASY
+Which class is the superclass of all classes in Java?|System|Class|Object|Reflect|3|EASY
+Which String method compares two strings ignoring case?|equals()|compareTo()|equalsIgnoreCase()|matches()|3|EASY
+Which collection sorts elements in natural order?|HashSet|LinkedHashSet|TreeSet|HashMap|3|MEDIUM
+Which block always executes whether an exception occurs or not?|catch|try|finally|throw|3|EASY
+Which of these is synchronized by default?|ArrayList|HashMap|StringBuilder|StringBuffer|4|HARD
+Which interface must a class implement to be serialized?|Serializable|Cloneable|Readable|Comparable|1|MEDIUM
+Which Java 17+ feature restricts which classes can extend or implement a type?|records|sealed classes|pattern matching|text blocks|2|HARD
+Which operator is used for unsigned right shift in Java?|>>|<<|>>>|<<<|3|HARD
+Which collection class implements both List and Deque interfaces?|Vector|Stack|ArrayDeque|LinkedList|4|HARD
+What is the return type of the hashCode() method?|long|int|String|boolean|2|MEDIUM
+Which keyword is used in a method signature to declare possible exceptions?|throw|throws|try|assert|2|EASY
+Which functional interface takes no arguments and returns a value?|Consumer|Function|Supplier|Predicate|3|HARD
+Which Stream terminal operation collects elements into a List or Set?|map()|filter()|collect()|peek()|3|HARD
+Which keyword is used to call a superclass constructor?|this|super|parent|base|2|EASY
+Which of these is NOT a valid Java identifier?|_count|$value|2ndVar|camelCase|3|EASY
+What does Optional.ofNullable(null) return?|throws NullPointerException|Optional.empty()|null|Optional.of(null)|2|HARD
+Which Map implementation allows one null key and multiple null values?|Hashtable|ConcurrentHashMap|TreeMap|HashMap|4|HARD
+Which Map implementation does NOT allow null keys or null values?|HashMap|LinkedHashMap|ConcurrentHashMap|WeakHashMap|3|HARD
+Which keyword makes a variable visible across threads without locking?|volatile|transient|synchronized|native|1|HARD
+Which keyword skips serialization of a specific field?|volatile|transient|static|final|2|HARD
+Which interface represents a task that can be executed asynchronously and return a result?|Runnable|Callable|Comparable|Serializable|2|HARD
+Which method pauses the current thread for a given duration?|wait()|yield()|sleep()|join()|3|MEDIUM
+Which class in java.time represents a date without a time zone?|Instant|ZonedDateTime|LocalDate|OffsetTime|3|MEDIUM
+Which exception is thrown when an invalid cast is attempted at runtime?|ClassCastException|IllegalArgumentException|NumberFormatException|NoSuchMethodException|1|MEDIUM
+Which keyword allows a default method implementation inside an interface?|default|virtual|override|mixin|1|HARD
+Which Java feature introduced immutable data carrier classes with auto-generated equals and hashCode?|enums|records|annotations|varargs|2|HARD
+Which keyword enables local variable type inference in Java 10+?|auto|let|var|dynamic|3|MEDIUM
+Which collection follows LIFO order and is preferred over Stack?|Queue|ArrayDeque|LinkedHashSet|EnumSet|2|HARD
+Which method is used to start a new thread of execution?|run()|execute()|start()|begin()|3|EASY
+Which access modifier allows access within the same package and subclasses?|private|default|protected|public|3|MEDIUM
+Which exception is thrown when parsing a non-numeric string to an int?|ParseException|NumberFormatException|InputMismatchException|FormatException|2|MEDIUM
+Which annotation tells the compiler to verify a method overrides a superclass method?|@Override|@Inherited|@Target|@Retention|1|MEDIUM
+Which package is imported automatically in every Java program?|java.util|java.io|java.lang|java.net|3|EASY
+Which comparison checks reference equality rather than value equality?|equals()|compareTo()|==|Objects.equals()|3|MEDIUM
